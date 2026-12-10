@@ -1,19 +1,34 @@
-
 # Elizabeth Consulting International Inc
 
-👋 Hi there 👋, Welcome to Elizabeth Consulting International's GitHub site. Our code is developed in public and private repositories on GitHub.
+We bring applied research, data analysis, and software development together to
+help teams investigate technical questions, assess options, and build tools they
+can use. We’re based in Castries, Saint Lucia.
 
-## About ECI
+## Climate tools for engineering design
 
-Elizabeth Consulting International (ec-intl) is a professional consulting services firm registered in Castries, Saint Lucia.
+- **[ecodesign](https://ecodesign.clima.caltech.edu/)** lets engineers and
+  designers explore historical and projected design conditions and find weather
+  files for selected cities. The Climate Modeling Alliance provides the
+  application in collaboration with ECI.
+- **[CliDApp for Rhino](https://pypi.org/project/CliDApp4Rhino/)** brings
+  weather files from the CliDApp API into Rhino design workflows. ECI maintains
+  the Python package.
 
-We bring value to our clients by streamlining and automating their current processes; by helping them design new, competitive products and services that exploit modern technological advances; and by building resilience into their business model through risk and vulnerability assessments and adaptation and mitigation planing.
+## Tools we use in research and development
 
-## :hammer_and_wrench: Some of the 👩‍💻 Programming Languages used at our Company
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/julia/julia-original-wordmark.svg" title="Julia" alt="Julia" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-line.svg" title="C++" alt="C++" width="40" height="40"/>&nbsp;
-</div>
+- **[Chartly](https://github.com/ec-intl/chartly)** helps produce scientific
+  figures in Python, including subplots, overlays, and maps. [Install from
+  PyPI](https://pypi.org/project/chartly/)
+- **[PTColors](https://github.com/ec-intl/ptcolors)** makes status, warning, and
+  error messages easier to read in Python scripts. [Install from
+  PyPI](https://pypi.org/project/ptcolors/)
+- **PTColors.jl** provides timestamped messages and grouped output for Julia
+  research code.
+- **EngEcon** supports time-value-of-money calculations in Python.
+
+## Work with us
+
+For a software question or bug report, use the relevant repository’s Issues tab.
+To discuss a research or software project, visit
+[ec-intl.com](https://ec-intl.com/) or email
+[info@ec-intl.com](mailto:info@ec-intl.com).
